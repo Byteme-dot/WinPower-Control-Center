@@ -209,4 +209,4 @@ Overlay button clicked
 
 ## 🙌 Author
 
-Abhishek Kumar - B.Tech Student, The NorthCap University
+Abhishek Kumar
